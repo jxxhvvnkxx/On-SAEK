@@ -1,2 +1,2 @@
 # On-SAEK
-LikeLion 14th IDEATHON
+LikeLion 14th IDEATHON Project
